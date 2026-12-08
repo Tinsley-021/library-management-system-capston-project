@@ -1,0 +1,6 @@
+{
+  "name": "Meridian 2030 — UN SDG Research & Action Hub",
+  "description": "Curated UN Sustainable Development Goals research archive, personal reading list tracker, and quantified SDG impact pledge studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
